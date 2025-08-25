@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/FlightGame/Scenes/Title.unity
+    guid: a93351c1e7af5431f9420d0313362568
+  - enabled: 1
+    path: Assets/FlightGame/Scenes/Main.unity
+    guid: 2cf361cbbd5d24728883bea67b02ff20
+  - enabled: 1
+    path: Assets/FlightGame/Scenes/Goal.unity
+    guid: f1c9f4a7b2a7740a3ba09c7f99ee8a4e
+  - enabled: 1
+    path: Assets/FlightGame/Scenes/GameOver.unity
+    guid: ed66662c82a44493e8a3b194d394ab73
+  m_configObjects: {}
